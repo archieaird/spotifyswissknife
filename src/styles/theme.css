@@ -1,0 +1,24 @@
+/* Theme variables for Spotify colors */
+:root {
+  --spotify-green: #1DB954;
+  --spotify-black: #191414;
+  --spotify-dark: #121212;
+  --spotify-light: #FFFFFF;
+  --spotify-gray: #B3B3B3;
+}
+
+.dark {
+  --bg-primary: var(--spotify-black);
+  --bg-secondary: var(--spotify-dark);
+  --text-primary: var(--spotify-light);
+  --text-secondary: var(--spotify-gray);
+  --accent: var(--spotify-green);
+}
+
+.light {
+  --bg-primary: var(--spotify-light);
+  --bg-secondary: #F5F5F5;
+  --text-primary: var(--spotify-black);
+  --text-secondary: #666666;
+  --accent: var(--spotify-green);
+}
